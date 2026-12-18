@@ -3,6 +3,10 @@
 Single-file HTML canvas animation: a bloodshot eye rendered entirely in ASCII.
 Open `ascii-eye-2.html` in a browser. No dependencies, no build.
 
+## Demo
+
+![demo](wp.gif)
+
 ## Interaction
 
 - **Move pointer** — eye and pupil track the cursor.
